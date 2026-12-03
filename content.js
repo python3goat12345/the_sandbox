@@ -1,75 +1,56 @@
 const SANDBOX_DATA = {
   site: {
     title: "THE SANDBOX",
-    tagline: "YOU WERE NEVER SUPPOSED TO FIND THIS PLACE.",
-    status: "SYSTEM ONLINE",
+    tagline: "JUST LISTEN.",
+    status: "MOVIE 01 // IN PRODUCTION",
     startingCredits: 20
   },
 
-  donation: {
-    enabled: true,
-    url: ""
+  trailer: {
+    title: "The Sandbox Trailer",
+    description: "Current public transmission from The Sandbox.",
+    thumbnail: "assets/images/episode1-trailer.jpg",
+    video: "https://youtu.be/jMoj5yLZMhk",
+    released: true,
+    reward: 10
   },
-
-  episodes: [
-    {
-      number: 1,
-      title: "Episode One",
-      description:
-        "Emma begins to realize that the world around her isn't what it seems.",
-      thumbnail: "assets/images/episode1.jpg",
-      video: "assets/videos/episode1.mp4",
-      released: true,
-
-      trailer: "https://youtu.be/jMoj5yLZMhk",
-      trailerThumbnail: "assets/images/episode1-trailer.jpg",
-      trailerReleased: true,
-      trailerReward: 10
-    },
-
-    {
-      number: 2,
-      title: "Episode Two",
-      description:
-        "Emma ventures deeper into the Sandbox and starts discovering things that were supposed to stay hidden.",
-      thumbnail: "assets/images/episode2.jpg",
-      video: "assets/videos/episode2.mp4",
-      released: false,
-
-      trailer: "",
-      trailerThumbnail: "assets/images/episode2-trailer.jpg",
-      trailerReleased: false,
-      trailerReward: 10
-    }
-  ],
 
   characters: [
     {
       name: "Emma",
       image: "assets/images/Emma.png",
-      description:
-        "Emma is trapped inside the Sandbox and refuses to stop searching for the truth.",
+      description: "A curious newcomer who refuses to accept the Sandbox's rules without asking why.",
       classified: false
     },
     {
       name: "Leo",
       image: "assets/images/Leo.png",
-      description:
-        "Leo knows far more about the Sandbox than he is willing to explain.",
+      description: "Cautious, sarcastic and usually the first person to point out when an idea is probably terrible.",
+      classified: false
+    },
+    {
+      name: "Morty",
+      image: "",
+      description: "A member of the group with a talent for finding the funny side of very bad situations.",
       classified: false
     },
     {
       name: "Frame",
       image: "assets/images/frame.png",
-      description:
-        "The intelligence believed to control the Sandbox.",
+      description: "The strange, theatrical intelligence believed to control the Sandbox. Some of his earliest memories are missing.",
       classified: false
     },
     {
       name: "Reflight",
-      image: "assets/images/reflight.png",
-      description: "[ INFORMATION RESTRICTED ]",
+      image: "",
+      description: "[ INFORMATION RESTRICTED // DO NOT OPEN ]",
       classified: true
+    },
+    {
+      name: "Assistant",
+      image: "",
+      description: "A bright, cheerful system assistant whose idea of being helpful may not match everyone else's.",
+      classified: false
     }
   ],
 
@@ -83,7 +64,6 @@ const SANDBOX_DATA = {
       cost: 15,
       released: false
     },
-
     {
       id: "emma-model",
       name: "Emma Figure",
@@ -93,7 +73,6 @@ const SANDBOX_DATA = {
       cost: 30,
       released: false
     },
-
     {
       id: "leo-model",
       name: "Leo Figure",
@@ -103,7 +82,6 @@ const SANDBOX_DATA = {
       cost: 30,
       released: false
     },
-
     {
       id: "frame-model",
       name: "Frame Figure",
@@ -113,12 +91,11 @@ const SANDBOX_DATA = {
       cost: 50,
       released: true
     },
-
     {
       id: "reflight-model",
       name: "████████",
       description: "[ FABRICATION FILE CLASSIFIED ]",
-      image: "assets/images/reflight-model.jpg",
+      image: "",
       file: "",
       cost: 0,
       released: false
